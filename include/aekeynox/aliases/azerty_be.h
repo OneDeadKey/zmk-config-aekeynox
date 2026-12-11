@@ -1,5 +1,5 @@
-// France
-// https://kbdlayout.info/kbdfr
+// Belgium
+// https://kbdlayout.info/kbdbe
 
 /**
  * OS_SELECT
