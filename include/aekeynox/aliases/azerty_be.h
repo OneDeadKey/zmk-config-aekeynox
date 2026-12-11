@@ -20,8 +20,6 @@
   #define OS_SELECT(behavior, i2, i3, i4) behavior
 #endif
 
-
-
 /**
  * Action Combos
  */
@@ -43,7 +41,7 @@
 #define DEAD_CIRCUMFLEX        LBKT
 #define DEAD_DIAERESIS         LBRC
 #define DEAD_TILDE OS_SELECT ( RA(FSLH) ,, RA(N) , )
-#define DEAD_GRAVE OS_SELECT ( RA(BSLH) ,, NUHS  , ) 
+#define DEAD_GRAVE OS_SELECT ( RA(BSLH) ,, NUHS  , )
 #define DEAD_ACUTE             RA(SQT)
 
 
@@ -60,14 +58,14 @@
 #define  C_ADIA DI_DIA    Q  // ä
 #define SC_ADIA DI_DIA LS(Q) // Ä
 
-// uppercase: À È Ù       ( default      ,, macOS     , Linux)
-#define SC_AGRV OS_SELECT ( DI_GRV LS(Q) ,, &caps N0  , &caps N0  ) // À
-#define SC_EGRV OS_SELECT ( DI_GRV LS(E) ,, &caps N7  , &caps N7  )// È
-#define SC_UGRV OS_SELECT ( DI_GRV LS(U) ,, &caps SQT , &caps SQT ) // Ù
+// uppercase: À È Ù É
+#define SC_AGRV DI_GRV LS(Q) // À
+#define SC_EGRV DI_GRV LS(E) // È
+#define SC_UGRV DI_GRV LS(U) // Ù
+#define SC_EACU DI_ACU LS(E) // É
 
-// uppercase: É Ç         ( default       , CP1252                    , macOS    , Linux    )
-#define SC_EACU OS_SELECT ( DI_ACU LS(E) ,                            , &caps N2 ,          )// É
-#define SC_CCDL OS_SELECT ( &kp LS(C)    , CP1252_UPPERCASE_C_CEDILLA , &caps N9 , &caps N9 ) // Ç
+// uppercase: Ç           ( default   , CP1252                     , macOS    , Linux    )
+#define SC_CCDL OS_SELECT ( &kp LS(C) , CP1252_UPPERCASE_C_CEDILLA , &caps N9 , &caps N9 ) // Ç
 
 #include "dead_keys.h"
 
@@ -80,46 +78,46 @@
 
 #define SA(key) RS(RA(key))
 
-// first row              ( default       ,, macOS         , Linux         )             
+// first row              ( default       ,, macOS         , Linux         )
 #define S_CARET OS_SELECT ( &kp RA(N6)    ,, DI_CIR SPACE  ,               )
 #define S_LT    OS_SELECT ( &kp NUBS      ,, &kp GRAVE     ,               )
 #define S_GT    OS_SELECT ( &kp PIPE2     ,, &kp TILDE     ,               )
 #define S_DLLR              &kp RBKT
 #define S_PRCNT             &kp LS(SQT)
-#define S_AT    OS_SELECT ( &kp RA(N2)    ,, &kp NUBS      ,               ) 
+#define S_AT    OS_SELECT ( &kp RA(N2)    ,, &kp NUBS      ,               )
 #define S_AMPS              &kp N1
 #define S_STAR  OS_SELECT ( &kp RBKT      ,, &kp RBRC      ,               )
 #define S_SQT               &kp N4
-#define S_GRAVE OS_SELECT ( DI_GRV SPACE  ,,               ,               )    
+#define S_GRAVE             DI_GRV SPACE
 
-// second row             ( default       ,, macOS         , Linux         )            
-#define S_LBRC  OS_SELECT ( &kp RA(N9)    ,, &kp RA(N5)    ,               )  
+// second row             ( default       ,, macOS         , Linux         )
+#define S_LBRC  OS_SELECT ( &kp RA(N9)    ,, &kp RA(N5)    ,               )
 #define S_LPAR              &kp N5
 #define S_RPAR              &kp MINUS
-#define S_RBRC  OS_SELECT ( &kp RA(N0)    ,, &kp RA(MINUS) ,               )        
+#define S_RBRC  OS_SELECT ( &kp RA(N0)    ,, &kp RA(MINUS) ,               )
 #define S_EQUAL             &kp FSLH
-#define S_BSLH  OS_SELECT ( &kp RA(NUBS)  ,, &kp SA(DOT)   ,               )           
-#define S_PLUS  OS_SELECT ( &kp LS(FSLH)  ,, &kp QMARK     ,               )        
-#define S_MINUS             &kp EQUAL 
+#define S_BSLH  OS_SELECT ( &kp RA(NUBS)  ,, &kp SA(DOT)   ,               )
+#define S_PLUS              &kp QMARK
+#define S_MINUS             &kp EQUAL
 #define S_FSLH              &kp LS(DOT)
 #define S_DQT               &kp N3
 
-// third row              ( default       ,, macOS         , Linux         )           
-#define S_TILDE            DI_TLD SPACE
-#define S_LBKT  OS_SELECT ( &kp RA(LBKT)  ,, &kp SA(N5)    ,               )          
-#define S_RBKT  OS_SELECT ( &kp RA(RBKT)  ,, &kp SA(MINUS) ,               )          
-#define S_UNDER OS_SELECT ( &kp LS(EQUAL) ,, &kp PLUS      ,               )
-#define S_HASH  OS_SELECT ( &kp RA(N3)    ,, &kp PIPE2     ,               )          
-#define S_PIPE  OS_SELECT ( &kp RA(N1)    ,, &kp SA(L)     ,               )         
+// third row              ( default       ,, macOS         , Linux         )
+#define S_TILDE             DI_TLD SPACE
+#define S_LBKT  OS_SELECT ( &kp RA(LBKT)  ,, &kp SA(N5)    ,               )
+#define S_RBKT  OS_SELECT ( &kp RA(RBKT)  ,, &kp SA(MINUS) ,               )
+#define S_UNDER             &kp PLUS
+#define S_HASH  OS_SELECT ( &kp RA(N3)    ,, &kp PIPE2     ,               )
+#define S_PIPE  OS_SELECT ( &kp RA(N1)    ,, &kp SA(L)     ,               )
 #define S_EXCL              &kp N8
 #define S_SEMI              &kp COMMA
 #define S_COLON             &kp DOT
 #define S_QMARK             &kp LS(M)
 
-// extra                  ( default       ,, macOS         , Linux         )         
+// extra                  ( default       ,, macOS         , Linux         )
 #define S_COMMA             &kp M
 #define S_DOT               &kp LS(COMMA)
-#define S_MONEY OS_SELECT ( &kp RA(E)     ,, &kp RA(RBKT)  ,               )            &kp RA(E)
+#define S_MONEY OS_SELECT ( &kp RA(E)     ,, &kp RA(RBKT)  ,               ) // €
 
 /**
  * Non-ASCII Symbols
@@ -144,18 +142,18 @@
 #define C_ELLIP OS_SELECT ( &ellipsis      , CP1252_ELLIPSIS           , &kp RA(COMMA) ,               ) // …
 #define C_BLLT  OS_SELECT ( S_MINUS        , CP1252_BULLET             , &kp SA(COMMA) ,               ) // •
 #define C_MDOT  OS_SELECT ( S_DOT          , CP1252_MIDDLE_DOT         ,               ,               ) // ·
-#define C_LCXE  OS_SELECT ( &none          , CP1252_INVERTED_XMARK     , &kp RA(N8)   , &kp SA(N1)    ) // ¡
+#define C_LCXE  OS_SELECT ( &none          , CP1252_INVERTED_XMARK     , &kp RA(N8)    , &kp SA(N1)    ) // ¡
 #define C_KRAMQ OS_SELECT ( &none          , CP1252_INVERTED_QMARK     , &kp SA(M)     , &kp SA(MINUS) ) // ¿
 #define C_FEM   OS_SELECT ( &none          , CP1252_FEMININE_ORDINAL   ,               ,               ) // ª
 #define C_MASC  OS_SELECT ( &none          , CP1252_MASCULINE_ORDINAL  ,               , &kp SA(M)     ) // º
 #define C_NBSP  OS_SELECT ( &kp SPACE      , CP1252_NO_BREAK_SPACE     , &kp RA(SPACE) ,               )
 
 // math                   ( default   , CP1252                , macOS         , Linux         )
-#define C_EURO  OS_SELECT ( &kp RA(E) ,                       , &kp RA(RBKT)  ,               )            &kp RA(E)                                            // €
+#define C_EURO  OS_SELECT ( &kp RA(E) ,                       , &kp RA(RBKT)  ,               ) // €
 #define C_CENT  OS_SELECT ( &kp C     , CP1252_CENT           ,               , &kp RA(E)     ) // ¢
 #define C_MULT  OS_SELECT ( &kp X     , CP1252_MULTIPLICATION ,               , &kp SA(COMMA) ) // ×
-#define C_MICRO OS_SELECT ( &kp BSLH  ,                       , &kp RA(SEMI)  ,               )                                             // µ
-#define C_DEG               &kp UNDER                                            // °
+#define C_MICRO OS_SELECT ( &kp BSLH  ,                       , &kp RA(SEMI)  ,               ) // µ
+#define C_DEG               &kp UNDER                                                           // °
 
 /**
  * Caps-Word
