@@ -21,7 +21,7 @@
  * Base Layer (host-specific)
 ******************************************************************************/
 
-#ifdef KB_LAYOUT_AZERTY
+#if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE 
 
   &base_layer {
     display-name = "Base";

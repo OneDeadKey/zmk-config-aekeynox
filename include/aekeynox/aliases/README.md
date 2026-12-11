@@ -30,7 +30,7 @@ others:
 | ✅ | [`KB_LAYOUT_QWERTY_INTL`]  | United States / International     |
 |    |
 | ✅ | [`KB_LAYOUT_AZERTY`]       | France                            |
-| 💡 | [`KB_LAYOUT_AZERTY_BE`]    | Belgium                           |
+| ✅ | [`KB_LAYOUT_AZERTY_BE`]    | Belgium                           |
 |    |
 | ✅ | [`KB_LAYOUT_QWERTY_BR`]    | Brazil                            |
 | 💡 | [`KB_LAYOUT_QWERTY_CA`]    | Canada                            | Multilingual

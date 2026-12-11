@@ -164,7 +164,7 @@
 
 // Some layouts require extra layers to fit on a 3×10 grid
 #elif !defined KB_EXTRA_LAYERS_NONE
-  #if defined KB_LAYOUT_AZERTY
+  #if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE
     #include "extra_layers/azerty_1dk.dtsi"
   #elif defined KB_LAYOUT_BEPO
     #include "extra_layers/bepolar.dtsi"

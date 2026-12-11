@@ -11,6 +11,7 @@
 // 'Symbols' layer and relevant keyboard shortcuts in the 'Nav' layer.
 
 // #define KB_LAYOUT_AZERTY            // France
+// #define KB_LAYOUT_AZERTY_BE         // Belgium
 // #define KB_LAYOUT_BEPO              // France
 // #define KB_LAYOUT_BEPOLAR           // France
 // #define KB_LAYOUT_DVORAK            // US
