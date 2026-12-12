@@ -78,46 +78,46 @@
 
 #define SA(key) RS(RA(key))
 
-// first row              ( default       ,, macOS         , Linux         )
-#define S_CARET OS_SELECT ( &kp RA(N6)    ,, DI_CIR SPACE  ,               )
-#define S_LT    OS_SELECT ( &kp NUBS      ,, &kp GRAVE     ,               )
-#define S_GT    OS_SELECT ( &kp PIPE2     ,, &kp TILDE     ,               )
+// first row              ( default       ,, macOS         , )
+#define S_CARET OS_SELECT ( &kp RA(N6)    ,, DI_CIR SPACE  , )
+#define S_LT    OS_SELECT ( &kp NUBS      ,, &kp GRAVE     , )
+#define S_GT    OS_SELECT ( &kp PIPE2     ,, &kp TILDE     , )
 #define S_DLLR              &kp RBKT
 #define S_PRCNT             &kp LS(SQT)
-#define S_AT    OS_SELECT ( &kp RA(N2)    ,, &kp NUBS      ,               )
+#define S_AT    OS_SELECT ( &kp RA(N2)    ,, &kp NUBS      , )
 #define S_AMPS              &kp N1
-#define S_STAR  OS_SELECT ( &kp RBKT      ,, &kp RBRC      ,               )
+#define S_STAR  OS_SELECT ( &kp RBKT      ,, &kp RBRC      , )
 #define S_SQT               &kp N4
 #define S_GRAVE             DI_GRV SPACE
 
-// second row             ( default       ,, macOS         , Linux         )
-#define S_LBRC  OS_SELECT ( &kp RA(N9)    ,, &kp RA(N5)    ,               )
+// second row             ( default       ,, macOS         , )
+#define S_LBRC  OS_SELECT ( &kp RA(N9)    ,, &kp RA(N5)    , )
 #define S_LPAR              &kp N5
 #define S_RPAR              &kp MINUS
-#define S_RBRC  OS_SELECT ( &kp RA(N0)    ,, &kp RA(MINUS) ,               )
+#define S_RBRC  OS_SELECT ( &kp RA(N0)    ,, &kp RA(MINUS) , )
 #define S_EQUAL             &kp FSLH
-#define S_BSLH  OS_SELECT ( &kp RA(NUBS)  ,, &kp SA(DOT)   ,               )
+#define S_BSLH  OS_SELECT ( &kp RA(NUBS)  ,, &kp SA(DOT)   , )
 #define S_PLUS              &kp QMARK
 #define S_MINUS             &kp EQUAL
 #define S_FSLH              &kp LS(DOT)
 #define S_DQT               &kp N3
 
-// third row              ( default       ,, macOS         , Linux         )
+// third row              ( default       ,, macOS         , )
 #define S_TILDE             DI_TLD SPACE
-#define S_LBKT  OS_SELECT ( &kp RA(LBKT)  ,, &kp SA(N5)    ,               )
-#define S_RBKT  OS_SELECT ( &kp RA(RBKT)  ,, &kp SA(MINUS) ,               )
+#define S_LBKT  OS_SELECT ( &kp RA(LBKT)  ,, &kp SA(N5)    , )
+#define S_RBKT  OS_SELECT ( &kp RA(RBKT)  ,, &kp SA(MINUS) , )
 #define S_UNDER             &kp PLUS
-#define S_HASH  OS_SELECT ( &kp RA(N3)    ,, &kp PIPE2     ,               )
-#define S_PIPE  OS_SELECT ( &kp RA(N1)    ,, &kp SA(L)     ,               )
+#define S_HASH  OS_SELECT ( &kp RA(N3)    ,, &kp PIPE2     , )
+#define S_PIPE  OS_SELECT ( &kp RA(N1)    ,, &kp SA(L)     , )
 #define S_EXCL              &kp N8
 #define S_SEMI              &kp COMMA
 #define S_COLON             &kp DOT
 #define S_QMARK             &kp LS(M)
 
-// extra                  ( default       ,, macOS         , Linux         )
+// extra                  ( default       ,, macOS         , )
 #define S_COMMA             &kp M
 #define S_DOT               &kp LS(COMMA)
-#define S_MONEY OS_SELECT ( &kp RA(E)     ,, &kp RA(RBKT)  ,               ) // €
+#define S_MONEY OS_SELECT ( &kp RA(E)     ,, &kp RA(RBKT)  , ) // €
 
 /**
  * Non-ASCII Symbols
