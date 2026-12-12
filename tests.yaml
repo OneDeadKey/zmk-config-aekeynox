@@ -181,7 +181,7 @@ include:
     # Ergol on AZERTY-be
   - board: quacken_flex/rp2040
     artifact-name: azerty_be_to_ergol
-    cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY_BE;-DKB_EMULATION_ERGOL"
+    cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY_BE;-DKB_EMULATION_ERGOL;-DLINUX"
 
     # Ergol on QWERTY-intl
   - board: quacken_flex/rp2040
