@@ -235,7 +235,7 @@ Layout-Specific Adaptations
 ### AZERTY-1dk
 
 - [x] [`KB_LAYOUT_AZERTY`]: France
-- [ ] [`KB_LAYOUT_AZERTY_BE`]: Belgium
+- [x] [`KB_LAYOUT_AZERTY_BE`]: Belgium
 
 AZERTY is arguably one of the worst keyboard layouts ever made: <kbd>A</kbd>
 is not on the home row, the dot and the numbers require <kbd>Shift</kbd>,

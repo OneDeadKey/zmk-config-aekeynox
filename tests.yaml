@@ -178,6 +178,11 @@ include:
     artifact-name: azerty_to_ergol
     cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY;-DKB_EMULATION_ERGOL"
 
+    # Ergol on AZERTY-be
+  - board: quacken_flex/rp2040
+    artifact-name: azerty_be_to_ergol
+    cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY_BE;-DKB_EMULATION_ERGOL;-DLINUX"
+
     # Ergol on QWERTY-intl
   - board: quacken_flex/rp2040
     artifact-name: qwerty_intl_to_ergol
@@ -187,6 +192,11 @@ include:
   - board: quacken_flex/rp2040
     artifact-name: azerty_to_lafayette
     cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY;-DKB_EMULATION_QWERTY_LAFAYETTE"
+
+    # Lafayette on AZERTY_BE
+  - board: quacken_flex/rp2040
+    artifact-name: azerty_be_to_lafayette
+    cmake-args: -DDTS_EXTRA_CPPFLAGS="-DCI_IGNORE_USER_SETTINGS;-DKB_LAYOUT_AZERTY_BE;-DKB_EMULATION_QWERTY_LAFAYETTE"
 
     # Lafayette on QWERTY-intl
   - board: quacken_flex/rp2040

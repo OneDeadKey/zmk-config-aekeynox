@@ -33,6 +33,9 @@
 #ifdef KB_LAYOUT_AZERTY
   #define SHIFTED_NUMBERS
   #include "aliases/azerty.h"
+#elifdef KB_LAYOUT_AZERTY_BE
+  #define SHIFTED_NUMBERS
+  #include "aliases/azerty_be.h"
 #elifdef KB_LAYOUT_QWERTY_BR
   #include "aliases/qwerty_br.h"
 #elifdef KB_LAYOUT_QWERTY_DK
